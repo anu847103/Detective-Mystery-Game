@@ -1,0 +1,15 @@
+The Stolen Library Book
+One afternoon in the college library, a rare and valuable book from the reference section suddenly went missing.
+The librarian had briefly stepped out to answer a phone call.When she returned, the book was no longer on the shelf.
+At that time, only four students were inside the library:
+Arjun, Kavya, Rohan, and Meera.
+Each of them was doing their own work quietly.
+None of them reported seeing anything suspicious.
+Since the reference section is closely monitored,
+the thief must be one of the students present at that time.
+As the detective, you must examine the clues carefully and identify the culprit.
+Options are:
+1.Arjun
+2.Kavya
+3.Rohan
+4.Meera

@@ -1,0 +1,12 @@
+The Missing Phone
+During a group study session in the college classroom,a student named Riya left her phone on the desk.
+Four people were present in the classroom:
+Alice, Khushi, Muskan, and Neeraj.
+After the lunch break, the phone was missing.
+Everyone says they did not take the phone.
+Now your task is to analyze the clues and find the culprit.
+Options are:
+1.Alice 
+2.Khushi
+3.Muskan
+4.Neeraj

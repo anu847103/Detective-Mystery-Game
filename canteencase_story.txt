@@ -1,0 +1,15 @@
+The Missing Wallet
+One afternoon during lunch break, Rahul noticed that his wallet was missing from his bag in the college canteen. 
+The wallet contained some money and his ID card.
+At that time, only a few students were sitting near Rahul’s table.
+The canteen was not very crowded, but people were moving in and out.
+Three students were sitting close to Rahul’s bag: Aman, Riya, and Kunal.
+Rahul clearly remembers that he left his bag on the chair while he went to buy food.
+When he returned after a few minutes, the wallet was gone.
+The canteen manager said that someone was seen standing near Rahul’s chair while he was away.
+Now it is your job as the detective to find out who took the wallet.
+Choices are:
+1.Aman
+2.Riya
+3.Kunal
+4.Rahul

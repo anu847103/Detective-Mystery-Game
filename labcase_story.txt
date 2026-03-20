@@ -1,0 +1,14 @@
+The Science Lab Mystery
+One morning, the chemistry lab assistant discovered that an expensive chemical bottle was missing from the laboratory.
+The lab was locked overnight, but it had been opened earlier that morning for a short practical session.
+Only four students had entered the lab before the teacher arrived:
+Aditya, Sneha, Varun, and Pooja.
+After the session ended, the assistant noticed that
+the chemical bottle was gone.
+All four students claim they did not take it.
+Your task is to study the clues carefully and find the person responsible.
+Options are:
+1.Aditya
+2.Varun
+3.Seneha
+4.Pooja
